@@ -16,20 +16,28 @@ Language: English. Business, job and location kept vague. No health diagnosis, w
 - "This page is the newest thing on the list."
 - Photo: desk with tea, laptop, notebook.
 
-**3. How it started**
-- "As a kid I was sure: IIT."
-- "Because IIT people make good money."
-- Photo: old school notebook or an old photo you own.
+**3. Who I've been**
+- "I've been an engineer."
+- "A theatre artist. A writer. A marketer. An entrepreneur. A consultant."
+- "And a dog mom."
+- Small line: "Not in a straight line. Mostly all at once."
+- Photo: a collage of 3-4 small frames (notebook, theatre photo, laptop, dog).
 
-**4. Plot twist**
-- "It didn't happen. I did engineering."
-- "Then I did theatre, and I've never felt more alive."
-- Photo: real theatre photo (only one you own).
+**4. What each one gave me**
+- Engineer: how to solve problems.
+- Theatre artist: how to be seen.
+- Writer: how to say the thing.
+- Marketer: how to make people care.
+- Entrepreneur: how to lose money and keep going.
+- Consultant: how to listen.
+- Dog mom: how to come home.
+- Small line: "None of them gave me the answer. All of them gave me something."
+- Photo: one simple card per line, or a list on a colour block.
 
 **5. The messy middle**
-- "Then auditions took the love out of it."
-- "Then a business. Then money ran out. Then a job. Then the mountains, where I thought: this is it, I'm staying."
-- "Then a city. Another job. And I'm still figuring it out."
+- "Auditions took the love out of theatre."
+- "A business ran out of money. I took a job. I went to the mountains and thought: this is it, I'm staying."
+- "Then back to a city. Another job. Still figuring it out."
 - Photo: mountain photo, no location details.
 
 **6. The struggle**
@@ -77,4 +85,5 @@ Language: English. Business, job and location kept vague. No health diagnosis, w
 ## Open items
 - Turning point (slide 7): confirm or replace.
 - Handle name, for the cover or last slide.
-- Which real photos you have: theatre, mountain, school.
+- Which real photos you have: theatre, mountain, notebooks.
+- Role list (slide 3 and 4): add or remove roles, and edit the "what each one gave me" lines to sound like you.
