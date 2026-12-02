@@ -36,6 +36,9 @@
 | R32 | https://www.instagram.com/p/DfwtHkVlbdE/?img_index=3 | @thattgirlenergy | "November intention" self-care note (/p/ link, slide 4) | Soft note-to-self carousel tone |
 | R33 | https://www.instagram.com/reel/DgBcTLLS13e/ | @mini.pranjali_ | First post, excited "Let's go!" energy, #firstpost; 28K likes | Simple, unpolished first post that still travelled |
 | R34 | https://www.instagram.com/reel/Df9rIPIyYQe/ | @itspriyasharmaa | "A little closer to the girl I've always wanted to be", 100-day reset / becoming-her lifestyle vlog | Self-improvement-in-public format, soft lifestyle B-roll |
+| R35 | https://www.instagram.com/p/DccnTj1Dei7/?img_index=2 | @filmwcolleen | Re-intro carousel (slide 3): "Welcome to my corner of the internet", content "buckets", multifaceted so no label; 8.7K likes | Matches our "niche is me" idea; buckets = our six pillars |
+| R36 | https://www.instagram.com/p/DUIQD1aDfHV/ | @wandering.cowgirl | "New year, new intro" carousel, #starthere #intropost, hiking | Simple pinned "start here" intro format |
+| R37 | https://www.instagram.com/p/DKUX0T9vLGc/?img_index=6 | @chaoswithkhush | Intro carousel (slide 7): "a little piece of happiness mixed with some chaos & a taste of reality"; "be a part of my chaotic gang?" | Community-naming CTA and a chaos-meets-reality tagline |
 
 > Filled from public captions/metadata only. Video content (visuals, audio, edits) not yet reviewed.
 
