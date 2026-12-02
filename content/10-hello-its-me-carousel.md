@@ -57,18 +57,19 @@ Language: English. Business, job and location kept vague. No health diagnosis, w
 - Photo: dog at the window, gym shoes by the door.
 
 **9. What you'll find here**
-- Becoming Her (style, strength, confidence)
-- The Lives I Didn't Live (theatre, mountains, writing)
-- Rich Girl, Quiet Life (money, work, dreams)
-- Ordinary Days (dog, books, chai)
-- Making Peace With My Body (energy, rest)
-- Thoughts I Almost Kept to Myself
+- **Glow-Up in Progress:** getting fit, clear skin, long hair, the whole upgrade.
+- **Work-From-Bed Chronicles:** burnout, back pain, side hustles, and yapping about all of it.
+- **Pre-Rich Era:** the business, the money plans, and the insane-money goal, step by step.
+- **Style Trials:** finding my own fashion sense: skirts, barrel pants, salwar sets, bad outfit days.
+- **Peace, Pending:** books, chai, my dog, and trying to slow down.
+- **Passport Pending:** the trips I'm planning and the ones I'm daydreaming about.
 - Small line at the bottom: "Reels on Mon, Wed, Fri. Carousels on Tue, Thu, Sat. Sundays off."
+- Photo: six small colour-block cards, one per pillar.
 
 **10. CTA**
-- "If you're in the middle of something too, stay. There's room here."
-- "Tell me in the comments: what was your first life plan?"
-- "Follow along. Send this to a friend who's also 'figuring it out'."
+- "Thanks for stopping by."
+- Small line: "Stay a while. Which one are you here for?"
+- Small line: "Follow along, and send this to a friend who's also 'figuring it out'."
 
 ## Design (from the page aesthetics)
 - 1080x1350 per slide. Palette: marigold, terracotta, dusty rose, deep teal, sage, cream, ink (see `content/aesthetics.md`).
@@ -79,8 +80,8 @@ Language: English. Business, job and location kept vague. No health diagnosis, w
 
 ## Caption
 > Hello, it's me. I've changed careers, cities and life plans, and I'm still not sure what I'm going to be when I grow up.
-> This is the story so far, and where I'm headed. If you're in the middle too, there's room here.
-> What was your first life plan?
+> This is the story so far, and where I'm headed. Thanks for stopping by.
+> Which of the six are you here for?
 
 ## Open items
 - Turning point (slide 7): confirm or replace.
